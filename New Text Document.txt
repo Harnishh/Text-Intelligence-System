@@ -1,0 +1,18 @@
+Text-Intelligence-Engine/
+│
+├── data/
+│   └── sample_texts.txt
+│
+├── notebooks/
+│   └── 01_nlp_fundamentals.ipynb
+│
+├── src/
+│   ├── preprocessing.py
+│   ├── text_representation.py
+│   ├── classification.py
+│   └── extraction.py
+│
+├── app/
+│
+├── requirements.txt
+└── README.md
